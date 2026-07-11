@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f7f1e8"/><stop offset=".45" stop-color="#8aa3b8"/><stop offset="1" stop-color="#071120"/></linearGradient></defs>
+  <rect width="900" height="650" fill="url(#g)"/><circle cx="710" cy="115" r="100" fill="#d4a24c" opacity=".35"/><rect x="90" y="90" width="720" height="420" rx="20" fill="#fff" opacity=".15"/><path d="M210 530V276c0-80 64-145 144-145h92c80 0 144 65 144 145v254" fill="#071120" opacity=".72"/><path d="M270 530V290h120v240zm180 0V290h120v240z" fill="#f7f1e8"/><path d="M330 530V290h60v240zm180 0V290h60v240z" fill="#243d5a"/><circle cx="346" cy="190" r="54" fill="#efc7a4"/><circle cx="524" cy="190" r="54" fill="#efc7a4"/><text x="58" y="598" fill="#fafafa" font-size="48" font-family="Arial" font-weight="700">SCHOOL UNIFORMS</text>
+</svg>

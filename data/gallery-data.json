@@ -1,0 +1,80 @@
+{
+  "Schools": [
+    {
+      "title": "Kendriya Vidyalaya Uniform",
+      "category": "Schools",
+      "image": "/gallery/schools/Kendriya%20Vidyalaya%20Uniform.png",
+      "description": "Schools uniform work by Bhagwati Uniform House."
+    },
+    {
+      "title": "Sports Uniform",
+      "category": "Schools",
+      "image": "/gallery/schools/Sports%20Uniform.png",
+      "description": "Schools uniform work by Bhagwati Uniform House."
+    }
+  ],
+  "Corporate": [
+    {
+      "title": "Corporate",
+      "category": "Corporate",
+      "image": "/images/corporate-uniforms.svg",
+      "description": "Corporate uniform work by Bhagwati Uniform House."
+    }
+  ],
+  "Hospitals": [
+    {
+      "title": "Labcoat 3",
+      "category": "Hospitals",
+      "image": "/gallery/hospitals/labcoat%203.png",
+      "description": "Hospitals uniform work by Bhagwati Uniform House."
+    },
+    {
+      "title": "Men Labcoat 1",
+      "category": "Hospitals",
+      "image": "/gallery/hospitals/Men%20labcoat%201.png",
+      "description": "Hospitals uniform work by Bhagwati Uniform House."
+    },
+    {
+      "title": "Men Labcoat 3",
+      "category": "Hospitals",
+      "image": "/gallery/hospitals/Men%20labcoat%203.png",
+      "description": "Hospitals uniform work by Bhagwati Uniform House."
+    },
+    {
+      "title": "Srub Suit 1",
+      "category": "Hospitals",
+      "image": "/gallery/hospitals/Srub%20suit%201.png",
+      "description": "Hospitals uniform work by Bhagwati Uniform House."
+    }
+  ],
+  "Hospitality": [
+    {
+      "title": "Hospitality",
+      "category": "Hospitality",
+      "image": "/images/hospitality-uniforms.svg",
+      "description": "Hospitality uniform work by Bhagwati Uniform House."
+    }
+  ],
+  "Industrial": [
+    {
+      "title": "Industrial",
+      "category": "Industrial",
+      "image": "/images/industrial-uniforms.svg",
+      "description": "Industrial uniform work by Bhagwati Uniform House."
+    }
+  ],
+  "Security": [
+    {
+      "title": "ICare Security Uniform",
+      "category": "Security",
+      "image": "/gallery/security/ICare%20Security%20Uniform.png",
+      "description": "Security uniform work by Bhagwati Uniform House."
+    },
+    {
+      "title": "ICare Security",
+      "category": "Security",
+      "image": "/gallery/security/ICare%20Security.png",
+      "description": "Security uniform work by Bhagwati Uniform House."
+    }
+  ]
+}

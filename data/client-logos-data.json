@@ -1,0 +1,34 @@
+[
+  {
+    "name": "CGKG",
+    "image": "/logos/clients/CGKG.png"
+  },
+  {
+    "name": "ICARE",
+    "image": "/logos/clients/ICARE.png"
+  },
+  {
+    "name": "Ienergizer",
+    "image": "/logos/clients/ienergizer.png"
+  },
+  {
+    "name": "ISGEC",
+    "image": "/logos/clients/ISGEC.png"
+  },
+  {
+    "name": "M.Crpf",
+    "image": "/logos/clients/M.crpf.png"
+  },
+  {
+    "name": "Pc School",
+    "image": "/logos/clients/pc%20school.png"
+  },
+  {
+    "name": "PMS",
+    "image": "/logos/clients/PMS.png"
+  },
+  {
+    "name": "SSM",
+    "image": "/logos/clients/SSM.jpg"
+  }
+]

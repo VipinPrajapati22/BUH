@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#0b0b0b"/><stop offset=".55" stop-color="#243247"/><stop offset="1" stop-color="#d4a24c"/></linearGradient></defs>
+  <rect width="900" height="650" fill="url(#g)"/><rect x="130" y="90" width="640" height="430" rx="18" fill="#fff" opacity=".1"/><path d="M210 550V272c0-58 47-105 105-105h40c58 0 105 47 105 105v278" fill="#111827"/><path d="M455 550V272c0-58 47-105 105-105h40c58 0 105 47 105 105v278" fill="#0f172a"/><circle cx="335" cy="128" r="56" fill="#d5a37a"/><circle cx="580" cy="128" r="56" fill="#e5bd99"/><path d="M300 260h70l-35 95zm245 0h70l-35 95z" fill="#d4a24c"/><text x="58" y="598" fill="#fafafa" font-size="48" font-family="Arial" font-weight="700">CORPORATE UNIFORMS</text>
+</svg>

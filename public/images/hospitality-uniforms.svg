@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#2d1712"/><stop offset=".52" stop-color="#071120"/><stop offset="1" stop-color="#d4a24c"/></linearGradient></defs>
+  <rect width="900" height="650" fill="url(#g)"/><circle cx="450" cy="230" r="185" fill="#fff" opacity=".08"/><path d="M230 550V290c0-74 60-134 134-134h70c74 0 134 60 134 134v260" fill="#1f1515"/><path d="M455 550V290c0-74 60-134 134-134h70c74 0 134 60 134 134v260" fill="#151b24"/><circle cx="392" cy="145" r="54" fill="#d9a47e"/><circle cx="618" cy="145" r="54" fill="#e7b58a"/><path d="M360 282h72l-36 72zm226 0h72l-36 72z" fill="#d4a24c"/><text x="58" y="598" fill="#fafafa" font-size="48" font-family="Arial" font-weight="700">HOSPITALITY UNIFORMS</text>
+</svg>

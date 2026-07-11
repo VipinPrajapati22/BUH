@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 650">
+  <defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#dceef2"/><stop offset=".58" stop-color="#7db5c7"/><stop offset="1" stop-color="#071120"/></linearGradient></defs>
+  <rect width="900" height="650" fill="url(#g)"/><rect x="80" y="80" width="760" height="450" rx="18" fill="#fff" opacity=".18"/><path d="M230 550V288c0-72 58-130 130-130h100c72 0 130 58 130 130v262" fill="#8bd3e6"/><path d="M325 550V265h95v285zm155 0V265h95v285z" fill="#d9f4fa"/><circle cx="362" cy="150" r="54" fill="#e8b994"/><circle cx="510" cy="150" r="54" fill="#d8a075"/><path d="M410 320h44v44h44v44h-44v44h-44v-44h-44v-44h44z" fill="#d4a24c"/><text x="58" y="598" fill="#fafafa" font-size="48" font-family="Arial" font-weight="700">HOSPITAL UNIFORMS</text>
+</svg>
