@@ -5,8 +5,5 @@ out
 .env*.local
 .tmp
 tsconfig.tsbuildinfo
-public/gallery/**/*
-!public/gallery/**/
-!public/gallery/**/.gitkeep
 public/logos/clients/*
 !public/logos/clients/.gitkeep
