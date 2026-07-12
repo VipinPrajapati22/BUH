@@ -1,4 +1,6 @@
 import { unstable_cache } from "next/cache";
+import { readdir } from "node:fs/promises";
+import path from "node:path";
 import { industries } from "@/lib/site-data";
 import { prisma } from "@/lib/prisma";
 import type { GalleryItem, IndustryCategory } from "@/types/site";
@@ -8,6 +10,45 @@ const isProductionBuild = process.env.NEXT_PHASE === "phase-production-build";
 const shouldFetchDatabaseGallery = process.env.GALLERY_DB_LOOKUP === "true" && !isProductionBuild;
 
 const typedGalleryData = galleryData as Record<IndustryCategory, GalleryItem[]>;
+
+const imageExtensions = new Set([".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif", ".svg"]);
+
+const categoryFolderMap: Record<IndustryCategory, string> = {
+  Schools: "schools",
+  Corporate: "corporate",
+  Hospitals: "hospitals",
+  Hospitality: "hospitality",
+  Industrial: "industrial",
+  Security: "security"
+};
+
+function titleFromFilename(filename: string): string {
+  return filename
+    .replace(/\.[^.]+$/, "")
+    .replace(/[-_]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .replace(/\b\w/g, (letter) => letter.toUpperCase());
+}
+
+async function scanGalleryFolder(category: IndustryCategory): Promise<GalleryItem[]> {
+  const folderName = categoryFolderMap[category];
+  const folderPath = path.join(process.cwd(), "public", "gallery", folderName);
+  try {
+    const entries = await readdir(folderPath, { withFileTypes: true });
+    return entries
+      .filter((entry) => entry.isFile() && imageExtensions.has(path.extname(entry.name).toLowerCase()))
+      .sort((a, b) => a.name.localeCompare(b.name, undefined, { numeric: true }))
+      .map((entry) => ({
+        title: titleFromFilename(entry.name),
+        category,
+        image: `/gallery/${encodeURIComponent(folderName)}/${encodeURIComponent(entry.name)}`,
+        description: `${category} uniform work by Bhagwati Uniform House.`
+      }));
+  } catch {
+    return [];
+  }
+}
 
 async function loadGalleryImagesByCategory() {
   const grouped = {} as Record<IndustryCategory, GalleryItem[]>;
@@ -24,12 +65,7 @@ async function loadGalleryImagesByCategory() {
         const cat = img.category as IndustryCategory;
         if (grouped[cat]) {
           const filename = img.imageUrl.split("/").pop() ?? "";
-          const title = filename
-            .replace(/\.[^.]+$/, "")
-            .replace(/[-_]+/g, " ")
-            .replace(/\s+/g, " ")
-            .trim()
-            .replace(/\b\w/g, (letter) => letter.toUpperCase());
+          const title = titleFromFilename(filename);
           grouped[cat].push({
             title,
             category: cat,
@@ -45,7 +81,8 @@ async function loadGalleryImagesByCategory() {
 
   for (const industry of industries) {
     if (grouped[industry.category].length === 0) {
-      grouped[industry.category] = typedGalleryData[industry.category] ?? [];
+      const fsImages = await scanGalleryFolder(industry.category);
+      grouped[industry.category] = fsImages.length > 0 ? fsImages : (typedGalleryData[industry.category] ?? []);
     }
   }
 
